@@ -14,7 +14,7 @@ body {
   margin: 0;
   font-family: 'Poppins', sans-serif;
   color: var(--text);
-  background: var(--bg);
+ --bg: #012fff;
   overflow-x: hidden;
 }
 
